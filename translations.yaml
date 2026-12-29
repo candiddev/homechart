@@ -10336,6 +10336,63 @@ translations:
       домохозяйством в Homechart Cloud
     zh: 在 Homechart 中拥有家庭需要订阅，即使是自托管用户也是如此。您必须将以下自托管家庭的自托管 ID 链接到 Homechart Cloud
       上的新家庭或现有家庭
+  WebFormSubscriptionHelpDisclaimer:
+    ar: لا يتم نقل أي بيانات إلى Homechart Cloud، بل تُستخدم فقط لنقل تفاصيل الاشتراك
+      إلى النسخة المُستضافة ذاتيًا. هذا إجراء لمرة واحدة فقط، ولن تحتاج إلى ربط مُعرّف
+      النسخة المُستضافة ذاتيًا مرة أخرى. يُرجى التواصل معنا عبر [support@homechart.app](mailto:support@homechart.app)
+      في حال وجود أي مشاكل أو استفسارات.
+    context: Bottom disclaimer for subscription help
+    de: Es werden keine Daten an die Homechart Cloud übertragen. Sie dienen lediglich
+      der Übertragung der Abonnementdaten an Ihre selbstgehostete Instanz. Dies ist
+      eine einmalige Aktion. Sie müssen Ihre selbstgehostete ID nie wieder verknüpfen.
+      Bei Problemen oder Anliegen kontaktieren Sie uns bitte unter [support@homechart.app](mailto:support@homechart.app).
+    en: No data is transferred to Homechart Cloud, it’s just used to transfer the
+      subscription details to your self-hosted instance.  This is a one-time action,
+      you should never have to link your Self-Hosted ID again.  Please contact us
+      at [support@homechart.app](mailto:support@homechart.app) with any problems or
+      concerns.
+    es: No se transfieren datos a Homechart Cloud; solo se utilizan para transferir
+      los detalles de la suscripción a su instancia alojada. Esta acción es única;
+      no debería tener que volver a vincular su ID alojada. Si tiene algún problema
+      o inquietud, contáctenos en [support@homechart.app](mailto:support@homechart.app).
+    fr: Aucune donnée n&#39;est transférée vers Homechart Cloud; elle sert uniquement
+      à transférer les informations d&#39;abonnement vers votre instance auto-hébergée.
+      Cette action est ponctuelle; vous n&#39;aurez plus jamais besoin de lier votre
+      identifiant auto-hébergé. Pour toute question ou tout problème, veuillez nous
+      contacter à l&#39;adresse [support@homechart.app](mailto:support@homechart.app).
+    hi: होमचार्ट क्लाउड में कोई डेटा ट्रांसफर नहीं किया जाता, इसका इस्तेमाल सिर्फ़
+      आपकी सेल्फ़-होस्टेड इंस्टेंस में सब्सक्रिप्शन विवरण ट्रांसफर करने के लिए किया
+      जाता है। यह एक बार की कार्रवाई है, आपको अपनी सेल्फ़-होस्टेड आईडी को दोबारा लिंक
+      करने की ज़रूरत नहीं पड़ेगी। किसी भी समस्या या चिंता के लिए कृपया [support@homechart.app](mailto:support@homechart.app)
+      पर हमसे संपर्क करें।
+    it: Nessun dato viene trasferito a Homechart Cloud; viene utilizzato solo per
+      trasferire i dettagli dell&#39;abbonamento alla tua istanza self-hosted. Si
+      tratta di un&#39;operazione da eseguire una sola volta, non dovrai più collegare
+      il tuo ID Self-Hosted. Per qualsiasi problema o dubbio, contattaci all&#39;indirizzo
+      [support@homechart.app](mailto:support@homechart.app).
+    ja: Homechart Cloudにはデータは転送されません。サブスクリプション情報をセルフホストインスタンスに転送するために使用されます。これは1回限りの操作で、セルフホストIDを再度リンクする必要はありません。何か問題やご不明な点がございましたら、[support@homechart.app](mailto:support@homechart.app)までお問い合わせください。
+    nl: Er worden geen gegevens naar Homechart Cloud overgedragen, ze worden alleen
+      gebruikt om de abonnementsgegevens over te zetten naar uw zelfgehoste instantie.
+      Dit is een eenmalige actie; u hoeft uw zelfgehoste ID nooit meer te koppelen.
+      Neem contact met ons op via [support@homechart.app](mailto:support@homechart.app)
+      als u problemen of opmerkingen heeft.
+    pl: Żadne dane nie są przesyłane do Homechart Cloud, służą jedynie do przeniesienia
+      szczegółów subskrypcji do Twojej samodzielnie hostowanej instancji. Jest to
+      czynność jednorazowa i nigdy więcej nie będziesz musiał/a łączyć swojego identyfikatora
+      z usługą Self-Hosted. W przypadku jakichkolwiek problemów lub wątpliwości prosimy
+      o kontakt pod adresem [support@homechart.app](mailto:support@homechart.app).
+    pt: Nenhum dado é transferido para o Homechart Cloud, ele é usado apenas para
+      transferir os detalhes da assinatura para sua instância auto-hospedada. Esta
+      é uma ação única e você nunca mais precisará vincular seu ID auto-hospedado.
+      Entre em contato conosco pelo e-mail [support@homechart.app](mailto:support@homechart.app)
+      caso tenha algum problema ou preocupação.
+    ru: Никакие данные не передаются в Homechart Cloud, они используются только для
+      переноса данных подписки в ваш экземпляр на собственном сервере. Это действие
+      выполняется один раз, и вам больше не придётся привязывать свой идентификатор
+      на собственном сервере. Если у вас возникнут какие-либо проблемы или вопросы,
+      свяжитесь с нами по адресу [support@homechart.app](mailto:support@homechart.app).
+    zh: 不会有任何数据传输到 Homechart Cloud，它仅用于将订阅详情传输到您的自托管实例。此操作为一次性操作，您无需再次关联您的自托管 ID。如有任何疑问或顾虑，请通过
+      [support@homechart.app](mailto:support@homechart.app) 联系我们。
   WebFormSubscriptionRefreshSubscription:
     ar: تجديد الاشتراك
     context: Refresh linking a household to Homechart Cloud
@@ -10467,20 +10524,20 @@ translations:
     ru: Неизвестный
     zh: 未知
   WebFormSubscriptionSubscribeLifetime:
-    ar: اشتراك مدى الحياة
+    ar: اشترِ مدى الحياة
     context: Purchase a lifetime subscription
-    de: Lebenslanges Abonnement
-    en: Lifetime Subscription
-    es: Suscripción de por vida
-    fr: Abonnement à vie
-    hi: आजीवन सदस्यता
-    it: Abbonamento a vita
-    ja: 生涯サブスクリプション
-    nl: Levenslang abonnement
-    pl: Subskrypcja dożywotnia
-    pt: Assinatura vitalícia
-    ru: Пожизненная подписка
-    zh: 终身订阅
+    de: Lebenslanges Abonnement kaufen
+    en: Buy Lifetime
+    es: Compra de por vida
+    fr: Achetez à vie
+    hi: लाइफटाइम खरीदें
+    it: Acquista a vita
+    ja: 生涯購入
+    nl: Koop levenslang
+    pl: Kup na całe życie
+    pt: Compre vitalício
+    ru: Купить пожизненную подписку
+    zh: 购买终身权益
   WebFormSubscriptionSubscribeMonthly:
     ar: اشتراك شهري
     context: Subscribe on a month-by-month basis
@@ -10511,63 +10568,6 @@ translations:
     pt: Assine anualmente
     ru: Подписаться ежегодно
     zh: 每年订阅
-  WebFormSubscriptionhelpDisclaimer:
-    ar: لا يتم نقل أي بيانات إلى Homechart Cloud، بل تُستخدم فقط لنقل تفاصيل الاشتراك
-      إلى النسخة المُستضافة ذاتيًا. هذا إجراء لمرة واحدة فقط، ولن تحتاج إلى ربط مُعرّف
-      النسخة المُستضافة ذاتيًا مرة أخرى. يُرجى التواصل معنا عبر [support@homechart.app](mailto:support@homechart.app)
-      في حال وجود أي مشاكل أو استفسارات.
-    context: Bottom disclaimer for subscription help
-    de: Es werden keine Daten an die Homechart Cloud übertragen. Sie dienen lediglich
-      der Übertragung der Abonnementdaten an Ihre selbstgehostete Instanz. Dies ist
-      eine einmalige Aktion. Sie müssen Ihre selbstgehostete ID nie wieder verknüpfen.
-      Bei Problemen oder Anliegen kontaktieren Sie uns bitte unter [support@homechart.app](mailto:support@homechart.app).
-    en: No data is transferred to Homechart Cloud, it’s just used to transfer the
-      subscription details to your self-hosted instance.  This is a one-time action,
-      you should never have to link your Self-Hosted ID again.  Please contact us
-      at [support@homechart.app](mailto:support@homechart.app) with any problems or
-      concerns.
-    es: No se transfieren datos a Homechart Cloud; solo se utilizan para transferir
-      los detalles de la suscripción a su instancia alojada. Esta acción es única;
-      no debería tener que volver a vincular su ID alojada. Si tiene algún problema
-      o inquietud, contáctenos en [support@homechart.app](mailto:support@homechart.app).
-    fr: Aucune donnée n&#39;est transférée vers Homechart Cloud; elle sert uniquement
-      à transférer les informations d&#39;abonnement vers votre instance auto-hébergée.
-      Cette action est ponctuelle; vous n&#39;aurez plus jamais besoin de lier votre
-      identifiant auto-hébergé. Pour toute question ou tout problème, veuillez nous
-      contacter à l&#39;adresse [support@homechart.app](mailto:support@homechart.app).
-    hi: होमचार्ट क्लाउड में कोई डेटा ट्रांसफर नहीं किया जाता, इसका इस्तेमाल सिर्फ़
-      आपकी सेल्फ़-होस्टेड इंस्टेंस में सब्सक्रिप्शन विवरण ट्रांसफर करने के लिए किया
-      जाता है। यह एक बार की कार्रवाई है, आपको अपनी सेल्फ़-होस्टेड आईडी को दोबारा लिंक
-      करने की ज़रूरत नहीं पड़ेगी। किसी भी समस्या या चिंता के लिए कृपया [support@homechart.app](mailto:support@homechart.app)
-      पर हमसे संपर्क करें।
-    it: Nessun dato viene trasferito a Homechart Cloud; viene utilizzato solo per
-      trasferire i dettagli dell&#39;abbonamento alla tua istanza self-hosted. Si
-      tratta di un&#39;operazione da eseguire una sola volta, non dovrai più collegare
-      il tuo ID Self-Hosted. Per qualsiasi problema o dubbio, contattaci all&#39;indirizzo
-      [support@homechart.app](mailto:support@homechart.app).
-    ja: Homechart Cloudにはデータは転送されません。サブスクリプション情報をセルフホストインスタンスに転送するために使用されます。これは1回限りの操作で、セルフホストIDを再度リンクする必要はありません。何か問題やご不明な点がございましたら、[support@homechart.app](mailto:support@homechart.app)までお問い合わせください。
-    nl: Er worden geen gegevens naar Homechart Cloud overgedragen, ze worden alleen
-      gebruikt om de abonnementsgegevens over te zetten naar uw zelfgehoste instantie.
-      Dit is een eenmalige actie; u hoeft uw zelfgehoste ID nooit meer te koppelen.
-      Neem contact met ons op via [support@homechart.app](mailto:support@homechart.app)
-      als u problemen of opmerkingen heeft.
-    pl: Żadne dane nie są przesyłane do Homechart Cloud, służą jedynie do przeniesienia
-      szczegółów subskrypcji do Twojej samodzielnie hostowanej instancji. Jest to
-      czynność jednorazowa i nigdy więcej nie będziesz musiał/a łączyć swojego identyfikatora
-      z usługą Self-Hosted. W przypadku jakichkolwiek problemów lub wątpliwości prosimy
-      o kontakt pod adresem [support@homechart.app](mailto:support@homechart.app).
-    pt: Nenhum dado é transferido para o Homechart Cloud, ele é usado apenas para
-      transferir os detalhes da assinatura para sua instância auto-hospedada. Esta
-      é uma ação única e você nunca mais precisará vincular seu ID auto-hospedado.
-      Entre em contato conosco pelo e-mail [support@homechart.app](mailto:support@homechart.app)
-      caso tenha algum problema ou preocupação.
-    ru: Никакие данные не передаются в Homechart Cloud, они используются только для
-      переноса данных подписки в ваш экземпляр на собственном сервере. Это действие
-      выполняется один раз, и вам больше не придётся привязывать свой идентификатор
-      на собственном сервере. Если у вас возникнут какие-либо проблемы или вопросы,
-      свяжитесь с нами по адресу [support@homechart.app](mailto:support@homechart.app).
-    zh: 不会有任何数据传输到 Homechart Cloud，它仅用于将订阅详情传输到您的自托管实例。此操作为一次性操作，您无需再次关联您的自托管 ID。如有任何疑问或顾虑，请通过
-      [support@homechart.app](mailto:support@homechart.app) 联系我们。
   WebFormTableAuthHouseholdMembersInviteToken:
     ar: دعوة رمز
     context: Token used to invite a member to household
@@ -13786,6 +13786,51 @@ translations:
     pt: Seu dispositivo está bloqueando notificações, permita-as para o Homechart
     ru: Ваше устройство блокирует уведомления, пожалуйста, разрешите их для Homechart
     zh: 您的设备已屏蔽通知，请允许 Homechart 发出通知
+  WebPaymentAppleNoRestorable:
+    ar: لم يتم العثور على أي مشتريات سابقة
+    context: Alert message for when no restorable purchases are found.
+    de: Keine vorherigen Käufe gefunden
+    en: No previous purchases found
+    es: No se encontraron compras anteriores
+    fr: Aucun achat précédent trouvé
+    hi: कोई पूर्व खरीदारी नहीं मिली
+    it: Nessun acquisto precedente trovato
+    ja: 過去の購入履歴は見つかりませんでした
+    nl: Geen eerdere aankopen gevonden
+    pl: Nie znaleziono poprzednich zakupów
+    pt: Nenhuma compra anterior encontrada
+    ru: Предыдущие покупки не найдены
+    zh: 未找到之前的购买记录
+  WebPaymentAppleRefundPurchase:
+    ar: استرداد ثمن الشراء
+    context: Refund purchases button
+    de: Rückerstattung Kauf
+    en: Refund Purchase
+    es: Reembolso de compra
+    fr: Achat remboursé
+    hi: खरीदारी की वापसी
+    it: Rimborso dell&#39;acquisto
+    ja: 返金購入
+    nl: Aankoop retourneren en terugbetalen
+    pl: Zwrot zakupu
+    pt: Reembolso da compra
+    ru: Возврат покупки
+    zh: 退款购买
+  WebPaymentAppleRestorePurchases:
+    ar: استعادة المشتريات
+    context: Restore purchases button
+    de: Käufe wiederherstellen
+    en: Restore Purchases
+    es: Restaurar compras
+    fr: Restaurer les achats
+    hi: खरीदारी वापस लौटाएं
+    it: Ripristina gli acquisti
+    ja: 購入履歴を復元する
+    nl: Aankopen herstellen
+    pl: Przywróć zakupy
+    pt: Restaurar compras
+    ru: Восстановить покупки
+    zh: 恢复购买
   WebPlanTasksOverdue:
     ar: متأخر
     context: Tasks that are past their due date
