@@ -5,7 +5,7 @@ description: Setup Homechart SSO
 title: Single Sign-On (SSO)
 ---
 
-Homechart can integrate with third-party Identity Providers (IdP) to authenticate users.  In the future, Homechart will also act as an Identity Provider (IdP), allowing applications to use Homechart for authentication via OpenID Connect (OIDC).
+Homechart can integrate with third-party Identity Providers (IdP) to authenticate users.  Homechart can also act as an Identity Provider (IdP), allowing applications to use Homechart for authentication via OpenID Connect (OIDC).
 
 ## Homechart as an Identity Provider {#provider}
 
@@ -286,5 +286,5 @@ users:
 **Homechart Command Line**
 
 {{< highlight bash >}}
-homechart_app_proxyAddress=[::1] homechart_app_proxyHeaderEmail=Remote-Email homechart_app_proxyHeaderName=Remote-Name ./homechart_linux_amd64 -c config.json serve
+homechart_app_proxyAddress=[::1] homechart_app_proxyHeaderEmail=Remote-Email homechart_app_proxyHeaderName=Remote-Name ./homechart_linux_amd64 -c config.json run
 {{< /highlight >}}
